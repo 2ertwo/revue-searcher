@@ -1,0 +1,17 @@
+node_modules/
+.cache/
+dist/
+*.log
+local-demo/
+release/
+.env
+.env.*
+*.mkv
+*.mp4
+*.m2ts
+*.ass
+*.srt
+*.zip
+*.tar.gz
+Thumbs.db
+.DS_Store

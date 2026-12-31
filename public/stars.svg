@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 300" fill="none">
+<defs>
+ <path id="s" d="M0-11Q1-1 9 0Q1 1 0 11Q-1 1-9 0Q-1-1 0-11" fill="currentColor"/>
+ <linearGradient id="fade"><stop stop-color="#f7bc74" stop-opacity=".24"/><stop offset=".32" stop-color="#ffa3a4" stop-opacity=".05"/><stop offset=".63" stop-color="#ffe5bf" stop-opacity=".64"/><stop offset="1" stop-color="#fbcb97" stop-opacity=".35"/></linearGradient>
+</defs>
+<g stroke="url(#fade)" stroke-width="1" opacity=".85">
+ <path d="M-15 245C468 531 754 166 935-15M-17 261C417 476 772 196 925-14"/>
+ <path d="M1246 322Q1398 229 1460 61M1277 320Q1405 230 1460 96"/>
+</g>
+<g color="#ffe4aa">
+ <use href="#s" transform="translate(56 94) scale(.62)"/>
+ <use href="#s" transform="translate(540 50) scale(.55)"/>
+ <use href="#s" transform="translate(785 183) scale(.8)"/>
+ <use href="#s" transform="translate(825 72) scale(1.38)"/>
+ <use href="#s" transform="translate(850 56) scale(.47)"/>
+ <use href="#s" transform="translate(1332 262) scale(.86)"/>
+ <use href="#s" transform="translate(1412 84) scale(.84)"/>
+ <use href="#s" transform="translate(638 260) scale(.5)"/>
+</g>
+<g fill="#ffe7aa" opacity=".7">
+ <circle cx="67" cy="233" r="1.2"/><circle cx="409" cy="25" r="1"/>
+ <circle cx="608" cy="85" r="1.5"/><circle cx="688" cy="44" r="1"/><circle cx="723" cy="117" r="2"/>
+ <circle cx="857" cy="103" r="1.5"/><circle cx="795" cy="247" r="1"/><circle cx="760" cy="217" r="2"/>
+ <circle cx="881" cy="243" r="2"/><circle cx="1260" cy="269" r="1"/><circle cx="1387" cy="38" r="1.5"/>
+</g></svg>
